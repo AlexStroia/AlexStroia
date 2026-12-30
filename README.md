@@ -2,7 +2,7 @@
 
 **Senior Fullstack Engineer — Flutter | Android | iOS | Spring**
 
-I'm a senior mobile engineer, consultant and contractor with 10+ years of experience shipping production apps. I've delivered 20+ applications end to end, from architecture and implementation to App Store / Google Play release and maintenance, across fintech, health, education, social and mobility.
+I'm a senior full stack engineer, consultant and contractor with 10+ years of experience shipping production apps. I've delivered 20+ applications end to end, from architecture and implementation to App Store / Google Play release and maintenance, across fintech, health, education, social and mobility.
 
 I focus on scalable architecture, real-time features, Bluetooth Low Energy integrations, applied cryptography for authentication, and exceptional user experience.
 
